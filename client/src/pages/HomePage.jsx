@@ -41,7 +41,7 @@ const HomePage = () => {
                         initial="hidden"
                         animate="visible"
                         variants={staggerContainer}
-                        className="max-w-4xl mx-auto pointer-events-auto"
+                        className="max-w-4xl mx-auto pointer-events-auto -translate-y-40"
                     >
                         <motion.span
                             variants={fadeInUp}
