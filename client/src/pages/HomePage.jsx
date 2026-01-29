@@ -41,11 +41,11 @@ const HomePage = () => {
                         initial="hidden"
                         animate="visible"
                         variants={staggerContainer}
-                        className="max-w-4xl mx-auto pointer-events-auto -translate-y-40"
+                        className="max-w-4xl mx-auto pointer-events-auto -translate-y-5"
                     >
                         <motion.span
                             variants={fadeInUp}
-                            className="inline-block text-accent uppercase tracking-[0.3em] text-sm md:text-base mb-6 font-semibold"
+                            className="inline-block text-accent uppercase tracking-[0.3em] text-sm md:text-base mb-6 font-semibold mt-2"
                         >
                             Est. 2024
                         </motion.span>
@@ -57,11 +57,11 @@ const HomePage = () => {
                         </motion.h1>
                         <motion.p
                             variants={fadeInUp}
-                            className="text-lg md:text-xl text-gray-200 font-light tracking-wide max-w-lg mx-auto mb-12 leading-relaxed"
+                            className="text-lg md:text-xl text-gray-200 font-light tracking-wide max-w-lg mx-auto mb-70 leading-relaxed"
                         >
                             Curated elegance for the modern woman. Discover a collection where style meets sophistication.
                         </motion.p>
-                        <motion.div variants={fadeInUp}>
+                        <motion.div variants={fadeInUp} className="mt-8">
                             <Link
                                 to="/shop"
                                 className="inline-block bg-white text-primary px-10 py-4 font-sans text-sm uppercase tracking-widest font-bold hover:bg-accent hover:text-white transition-all duration-500 ease-out transform hover:-translate-y-1 shadow-2xl"

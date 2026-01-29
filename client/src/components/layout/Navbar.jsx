@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { FaShoppingCart, FaUser, FaBars, FaTimes } from 'react-icons/fa';
 import { useState, useEffect } from 'react';
-import logoLandscape from '../../assets/logo_landscape.jpeg';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -30,7 +29,7 @@ const Navbar = () => {
                     {/* Logo Image */}
                     <Link to="/" className="flex-shrink-0 group">
                         <img
-                            src={logoLandscape}
+                            src="/logo.png"
                             alt="La Senora"
                             className="h-12 md:h-14 w-auto object-contain transition-transform duration-300 group-hover:opacity-90"
                         />
